@@ -183,7 +183,7 @@ function saveUpit(data) {
           + '<p style="font-family:Arial,sans-serif;font-size:12px;color:#0D0D0D;margin:6px 0 0;">'
           + '<a href="https://wa.me/385913584122" style="color:#25D366;font-weight:bold;text-decoration:none;">● WhatsApp</a> | '
           + '<a href="viber://chat/?number=%2B385913584122" style="color:#7360F2;font-weight:bold;text-decoration:none;">● Viber</a> | '
-          + '<a href="mailto:batinac.s@beorol.com" style="color:#E2231A;font-weight:bold;text-decoration:none;">● Email</a> | '
+          + '<a href="mailto:info.hr@beorol.com" style="color:#E2231A;font-weight:bold;text-decoration:none;">● Email</a> | '
           + '<a href="tel:+385913584122" style="color:#0D0D0D;font-weight:bold;text-decoration:none;">● +385 91 358 4122</a>'
           + '</p></td></tr>'
 
@@ -191,7 +191,7 @@ function saveUpit(data) {
           + '<tr><td style="padding:0 32px 24px;"><table width="100%" cellpadding="0" cellspacing="0" style="background:#0D0D0D;border-radius:10px;">'
           + '<tr><td style="padding:18px 22px;">'
           + '<p style="font-family:Arial,sans-serif;font-size:12px;color:#fff;margin:0 0 4px;"><strong>Saša Batinac</strong>, univ.spec.oec. · Predstavništvo Hrvatska</p>'
-          + '<p style="font-family:Arial,sans-serif;font-size:11px;color:rgba(255,255,255,.7);margin:0;">📧 batinac.s@beorol.com · 📱 +385 91 358 4122</p>'
+          + '<p style="font-family:Arial,sans-serif;font-size:11px;color:rgba(255,255,255,.7);margin:0;">📧 info.hr@beorol.com · 📱 +385 91 358 4122</p>'
           + '</td></tr></table></td></tr>'
 
           // Footer
@@ -203,7 +203,7 @@ function saveUpit(data) {
           subject: 'Potvrda upita — Grupacija Beorol',
           htmlBody: htmlBody,
           name: 'Grupacija Beorol — Predstavništvo Hrvatska',
-          replyTo: 'batinac.s@beorol.com'
+          replyTo: 'info.hr@beorol.com'
         });
 
       } catch (mailErr) {
